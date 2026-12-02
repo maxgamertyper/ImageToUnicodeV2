@@ -19,8 +19,10 @@ The application supports custom font conversion tables, configurable output sett
 
 ## 📖 Features
 * **Image Conversion**: Convert images into Unicode text representations.
+  * Should support all `ImageIO.read()` formats (JPEG, PNG, BMP, WBMP, GIF, and TIFF)
 
 * **Video Conversion**: Translate video frames into Unicode characters.
+  * Should support all the `JCodec` supported formats (MP4, MOV, MKV, etc.)
 
 * **Custom Fonts**: Generate conversion tables from font files, allowing different fonts to produce different visual results.
 
