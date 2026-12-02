@@ -12,7 +12,7 @@ The application supports custom font conversion tables, configurable output sett
 * [Example](#-example)
 * [Getting Started](#-getting-started)
 * [Configuration](#-configuration)
-* [Configuration Options](/docs/configOptions.md)
+* [Configuration Options](docs/configOptions.md)
 * [Custom Fonts](#custom-fonts--conversion-tables)
 * [Dependencies](#-dependencies)
 * [License](#-license)
