@@ -5,6 +5,13 @@ ImageToUnicodeV2 supports extensive customization that you can configure in the 
 To see an example configuration, see the [Example Configuration File](../ExampleImageToUnicodeConfig.json)
 
 
+## 📚 Quick Links:
+
+* [README](../README.md)
+* [Example Configuration](../ExampleImageToUnicodeConfig.json)
+* [Configuration Table](#-key-table)
+* [Walkthrough](#-walkthrough)
+
 ## About Configuration
 
 When the configuration file has the value set (i.e not `null`), you will not be prompted for input about the file.
@@ -14,7 +21,7 @@ If the value is set to `null`, you will be prompted with a pre-set question aski
 For most run-time customization, set everything to null.
 
 
-## 🔐 Key-Table
+## 🔐 Key Table
 
 | Option Name | Value Type | Description |
 | :---: | :---: | ---: |
