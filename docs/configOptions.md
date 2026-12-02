@@ -36,16 +36,12 @@ For most run-time customization, set everything to null.
 | DatatableStep | Integer | Controls the sampling step when generating a conversion table. Smaller steps provide greater accuracy but take longer to calculate. |
 | NormalFileOutput | String | Output destination for the normal brightness representation. |
 | InvertedFileOutput | String | Output destination for the inverted brightness representation. |
-| InvertBrighntess* | Bool | Determines whether brightness values should be inverted. |
-| BothBrightnesses** | Bool | Working directory used by the application |
+| InvertBrighntess | Bool | Determines whether brightness values should be inverted. |
+| BothBrightnesses | Bool | Generates both normal and inverted brightness outputs. Overrides `InvertBrighntess.` |
 | IsDisplayingPrecached | Bool | Determines whether to play previously generated video output or generate new data. |
 | PrecachedVideoDirectory | String | Directory containing precalculated video data. |
 | DisplayTxtFile | String | Text file used to display precalculated video output. |
 | DisplaySpeedFPS | Integer | Playback speed for precalculated videos. |
-
-\* I know this is a typo, but I'm just updating the readme currently
-
-** BothBrightnesses will override InvertBrighntess and call both
 
 
 ## 🚶 Walkthrough
@@ -76,7 +72,7 @@ ImageToUnicodeV2 can generate conversion tables from custom font files.
 
 The generated table can now be reused for future conversions without recalculating it.
 
-> Make sure to change your Notepad or Notepad++ font when doing this, or else it will look wrong
+> **Note**: Make sure your text editor uses the same font used to generate the conversion table. Otherwise, the resulting image may appear distorted.
 
 
 ### 3. Inverting Brightness
