@@ -12,6 +12,7 @@ The application supports custom font conversion tables, configurable output sett
 * [Example](#-example)
 * [Getting Started](#-getting-started)
 * [Configuration](#-configuration)
+* [Configuration Options](/docs/configOptions.md)
 * [Custom Fonts](#custom-fonts--conversion-tables)
 * [Dependencies](#-dependencies)
 * [License](#-license)
@@ -111,8 +112,9 @@ An example configuration is provided in ExampleImageToUnicodeConfig.json.
 
 Each setting contains a description, data type, and value. Settings with a null value allow the application to request the value when needed.
 
+For a detailed guide on each option see [**Configuration Options**](/docs/configOptions.md/#-key-table)
 
-*see docs for more*
+For a very simple walkthrough see [**Walkthrough**](/docs/configOptions.md/#-walkthrough)
 
 
 ## Custom Fonts & Conversion Tables
